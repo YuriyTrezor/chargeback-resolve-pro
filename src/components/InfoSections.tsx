@@ -6,6 +6,7 @@ import {
   Lightbulb, Clock, FileCheck,
   Shield, Wallet, BarChart3, BookOpen
 } from "lucide-react";
+import { ConsultationPopover } from "@/components/Navbar";
 
 const useCases = [
   { icon: Package, text: "Брокер не вывел средства или заблокировал счёт без оснований" },
@@ -247,14 +248,11 @@ const InfoSections = () => {
               Если платёж оказался проблемным, у Вас есть официальный инструмент его оспаривания. 
               Главное — действовать своевременно и корректно оформить обращение.
             </p>
-            <a
-              href="https://max.ru/u/f9LHodD0cOJt7NBEKU_MZoq8swMCoRvGT2ngCRv7Mvg_cV3LjHTY_wGF0Sw"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-cta text-cta-foreground font-body font-semibold rounded-md hover:opacity-90 transition-opacity"
-            >
-              Получить консультацию
-            </a>
+            <ConsultationPopover
+              label="Получить консультацию"
+              align="center"
+              triggerClassName="inline-flex items-center justify-center gap-2 px-8 py-4 bg-cta text-cta-foreground font-body font-semibold rounded-md hover:opacity-90 transition-opacity"
+            />
           </motion.div>
         </div>
       </section>

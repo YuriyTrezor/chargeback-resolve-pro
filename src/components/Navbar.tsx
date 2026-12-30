@@ -29,17 +29,24 @@ const managers = [
   },
 ].sort((a, b) => ["Анна Крылова", "Полина Тарасова", "Юрий Журавлев"].indexOf(a.name) - ["Анна Крылова", "Полина Тарасова", "Юрий Журавлев"].indexOf(b.name));
 
-const ConsultationPopover = ({ onSelect }: { onSelect?: () => void }) => (
+export const ConsultationPopover = ({
+  onSelect,
+  label = "Консультация",
+  triggerClassName = "px-5 py-2 bg-cta text-cta-foreground font-body text-sm font-semibold rounded-md hover:opacity-90 transition-opacity",
+  align = "end",
+}: {
+  onSelect?: () => void;
+  label?: string;
+  triggerClassName?: string;
+  align?: "start" | "center" | "end";
+}) => (
   <Popover>
     <PopoverTrigger asChild>
-      <button
-        type="button"
-        className="px-5 py-2 bg-cta text-cta-foreground font-body text-sm font-semibold rounded-md hover:opacity-90 transition-opacity"
-      >
-        Консультация
+      <button type="button" className={triggerClassName}>
+        {label}
       </button>
     </PopoverTrigger>
-    <PopoverContent align="end" collisionPadding={12} className="w-[min(20rem,calc(100vw-1.5rem))] max-h-[70dvh] overflow-y-auto p-0">
+    <PopoverContent align={align} collisionPadding={12} className="w-[min(20rem,calc(100vw-1.5rem))] max-h-[70dvh] overflow-y-auto p-0">
       <div className="px-4 py-3 border-b border-border bg-secondary">
         <div className="font-display font-bold text-foreground text-sm">Выберите специалиста</div>
         <div className="text-xs text-muted-foreground font-body mt-0.5">Ответим в течение нескольких минут</div>
