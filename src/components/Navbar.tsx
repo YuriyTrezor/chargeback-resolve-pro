@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Menu, X, Send, SearchCheck, ChevronRight } from "lucide-react";
+import { cn } from "@/lib/utils";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import avatarYuriy from "@/assets/avatars/yuriy.png";
 import avatarAnna from "@/assets/avatars/anna.png";
@@ -79,7 +80,10 @@ export const ConsultationPopover = ({
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={onSelect}
-                className="flex-1 inline-flex items-center justify-center gap-1.5 px-2 py-1.5 rounded border border-navy/20 text-navy text-xs font-semibold hover:bg-navy/5 transition-colors"
+                className={cn(
+                  "flex-1 inline-flex items-center justify-center gap-1.5 rounded border border-navy/20 text-navy font-semibold hover:bg-navy/5 transition-colors",
+                  m.max ? "px-2 py-1.5 text-xs" : "px-3 py-3 text-sm"
+                )}
               >
                 <Send className="w-3.5 h-3.5" />
                 Telegram

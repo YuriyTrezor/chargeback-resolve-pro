@@ -5,6 +5,7 @@ import avatarYuriy from "@/assets/avatars/yuriy.png";
 import avatarAnna from "@/assets/avatars/anna.png";
 import avatarPolina from "@/assets/avatars/polina.jpg";
 import heroBg from "@/assets/hero-bg.jpg";
+import { cn } from "@/lib/utils";
 
 const stats = [
   { value: "92.3%", label: "Возврат вложенных средств", icon: TrendingUp },
@@ -144,7 +145,10 @@ const HeroSection = () => {
                           href={m.tg}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg border border-navy/20 text-navy text-xs font-semibold hover:bg-navy/5 transition-colors"
+                          className={cn(
+                          "flex-1 inline-flex items-center justify-center gap-1.5 rounded-lg border border-navy/20 text-navy font-semibold hover:bg-navy/5 transition-colors",
+                          m.max ? "px-3 py-2 text-xs" : "px-3 py-3.5 text-sm"
+                        )}
                         >
                           <Send className="w-3.5 h-3.5" />
                           Telegram

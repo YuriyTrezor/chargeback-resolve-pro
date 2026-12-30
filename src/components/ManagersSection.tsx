@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Send } from "lucide-react";
+import { cn } from "@/lib/utils";
 import avatarYuriy from "@/assets/avatars/yuriy.png";
 import avatarAnna from "@/assets/avatars/anna.png";
 import avatarPolina from "@/assets/avatars/polina.jpg";
@@ -106,7 +107,10 @@ const ManagersSection = () => {
                   href={m.tg}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 w-full px-4 py-3 rounded-lg border-2 border-navy/20 text-navy font-body text-sm font-semibold hover:bg-navy/5 hover:border-navy/40 transition-colors"
+                  className={cn(
+                    "flex items-center justify-center gap-2 w-full rounded-lg border-2 border-navy/20 text-navy font-body font-semibold hover:bg-navy/5 hover:border-navy/40 transition-colors",
+                    m.max ? "px-4 py-3 text-sm" : "px-4 py-5 text-base mb-2"
+                  )}
                 >
                   <Send className="w-4 h-4" />
                   Telegram · {m.tgHandle}
