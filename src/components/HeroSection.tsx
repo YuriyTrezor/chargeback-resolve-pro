@@ -16,7 +16,7 @@ const managers = [
     name: "Юрий Журавлев",
     role: "Финансовый аналитик",
     avatar: avatarYuriy,
-    max: "https://max.ru/u/f9LHodD0cOLFPMZsfQvHwM-ndfwMLZa3aWepMMmYak1MfXlvZArt6w8mwG0",
+    max: "https://max.ru/u/f9LHodD0cOJ7NP7g5s7IaIhMW8_Q2spjo8xPtNnPMDH_JXo-_l2bAUvE_cw",
     tg: "https://t.me/yuriy_finance",
     tgHandle: "@yuriy_finance",
   },
