@@ -17,14 +17,14 @@ const managers = [
     name: "Анна Крылова",
     role: "Ведущий специалист по chargeback",
     avatar: avatarAnna,
-    max: "https://max.ru/u/f9LHodD0cOJt7NBEKU_MZoq8swMCoRvGT2ngCRv7Mvg_cV3LjHTY_wGF0Sw",
+    max: "",
     tg: "https://t.me/Annak005",
   },
   {
     name: "Полина Тарасова",
     role: "Специалист по работе с банками",
     avatar: avatarPolina,
-    max: "https://max.ru/u/f9LHodD0cOKTuyJ3w74xKB69rCiPNZgZG-hyzh4vhmhT1E2ByR507gqcIzA",
+    max: "",
     tg: "https://t.me/pol008t",
   },
 ].sort((a, b) => ["Анна Крылова", "Полина Тарасова", "Юрий Журавлев"].indexOf(a.name) - ["Анна Крылова", "Полина Тарасова", "Юрий Журавлев"].indexOf(b.name));
@@ -55,6 +55,7 @@ const ConsultationPopover = ({ onSelect }: { onSelect?: () => void }) => (
               </div>
             </div>
             <div className="flex gap-2">
+              {m.max && (
               <a
                 href={m.max}
                 target="_blank"
@@ -65,6 +66,7 @@ const ConsultationPopover = ({ onSelect }: { onSelect?: () => void }) => (
                 <span className="flex items-center justify-center w-4 h-4 rounded bg-white text-navy text-[10px] font-black leading-none">M</span>
                 MAX
               </a>
+              )}
               <a
                 href={m.tg}
                 target="_blank"

@@ -19,7 +19,7 @@ const managers = [
     role: "Ведущий специалист по chargeback",
     bio: "Сопровождает клиентов с момента обращения до возврата средств. Готовит claim в банк, формирует доказательную базу и контролирует сроки рассмотрения по правилам Visa и Mastercard.",
     avatar: avatarAnna,
-    max: "https://max.ru/u/f9LHodD0cOJt7NBEKU_MZoq8swMCoRvGT2ngCRv7Mvg_cV3LjHTY_wGF0Sw",
+    max: "",
     tg: "https://t.me/Annak005",
     tgHandle: "@Annak005",
   },
@@ -28,7 +28,7 @@ const managers = [
     role: "Специалист по работе с банками",
     bio: "Ведёт переговоры с банками-эмитентами, готовит претензии и сопровождает клиента на всех этапах диспута. Помогает быстро собрать пакет документов для подачи заявления.",
     avatar: avatarPolina,
-    max: "https://max.ru/u/f9LHodD0cOKTuyJ3w74xKB69rCiPNZgZG-hyzh4vhmhT1E2ByR507gqcIzA",
+    max: "",
     tg: "https://t.me/pol008t",
     tgHandle: "@pol008t",
   },
@@ -91,6 +91,7 @@ const ManagersSection = () => {
                 {m.bio}
               </p>
               <div className="w-full space-y-2.5 mt-auto">
+                {m.max && (
                 <a
                   href={m.max}
                   target="_blank"
@@ -100,6 +101,7 @@ const ManagersSection = () => {
                   <span className="flex items-center justify-center w-5 h-5 rounded bg-white text-navy text-[11px] font-black leading-none" aria-hidden="true">M</span>
                   Написать в MAX
                 </a>
+                )}
                 <a
                   href={m.tg}
                   target="_blank"
