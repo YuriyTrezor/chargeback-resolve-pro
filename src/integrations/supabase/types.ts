@@ -26,6 +26,7 @@ export type Database = {
           stage: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           agreed_amount?: number | null
           case_number: string
@@ -59,6 +60,7 @@ export type Database = {
           message: string
           sender_role: string
         }
+        ComputedFields: never
         Insert: {
           chat_id: string
           created_at?: string
@@ -94,6 +96,7 @@ export type Database = {
           name: string
           token: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -118,6 +121,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
