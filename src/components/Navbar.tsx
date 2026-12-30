@@ -27,7 +27,7 @@ const managers = [
     max: "",
     tg: "https://t.me/pol008t",
   },
-].sort((a, b) => ["Анна Крылова", "Полина Тарасова", "Юрий Журавлев"].indexOf(a.name) - ["Анна Крылова", "Полина Тарасова", "Юрий Журавлев"].indexOf(b.name));
+].sort((a, b) => ["Юрий Журавлев", "Анна Крылова", "Полина Тарасова"].indexOf(a.name) - ["Юрий Журавлев", "Анна Крылова", "Полина Тарасова"].indexOf(b.name));
 
 export const ConsultationPopover = ({
   onSelect,
